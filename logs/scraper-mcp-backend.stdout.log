@@ -1,0 +1,6 @@
+INFO:     127.0.0.1:61882 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62380 - "GET /api/coverage HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62381 - "GET /api/coverage HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62379 - "GET /api/capabilities HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62389 - "GET /api/capabilities HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57348 - "GET /health HTTP/1.1" 200 OK
