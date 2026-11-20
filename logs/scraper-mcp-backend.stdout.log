@@ -1,0 +1,561 @@
+INFO:     127.0.0.1:61882 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62380 - "GET /api/coverage HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62381 - "GET /api/coverage HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62379 - "GET /api/capabilities HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62389 - "GET /api/capabilities HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57348 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61245 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60879 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59922 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:59922 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59923 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:59924 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:59923 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:59924 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59925 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:59925 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59926 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:59926 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51347 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64151 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54257 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54257 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54259 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54260 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54259 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54260 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54261 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54261 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54266 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54266 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52241 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57491 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54003 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64777 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:64777 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64778 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:64779 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:64778 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:64779 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64780 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:64780 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64781 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:64781 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62481 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61332 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54892 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56212 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:56212 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56215 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:56216 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:56215 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:56216 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56217 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:56217 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56218 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:56218 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58043 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51830 - "GET /api/coverage?owner=sandraschi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53869 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:53869 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53872 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:53873 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:53872 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:53873 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53874 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:53874 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53876 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:53876 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62499 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64131 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61259 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61295 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59452 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59533 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56526 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51762 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55795 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56047 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61357 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52574 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51681 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59375 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51233 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60234 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52814 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62277 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57671 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64169 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54424 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61867 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57851 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51123 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54735 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58410 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60949 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56879 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60544 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59304 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51206 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64645 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60747 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63875 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65504 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63346 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63451 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51872 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53166 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53043 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52796 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56473 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62797 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49668 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59934 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63221 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53163 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64191 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59432 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55625 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54994 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51664 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63382 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56475 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49991 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57135 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49815 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60154 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64810 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61996 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60245 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51874 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56572 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58029 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56988 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63928 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62256 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59024 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58007 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54680 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62202 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58034 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56947 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60832 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53007 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57918 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57517 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65471 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60347 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59884 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62068 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54897 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60247 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65531 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63851 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64415 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56422 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62074 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64658 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61980 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65451 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55626 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59259 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59689 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51803 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53107 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53364 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51255 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61149 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51138 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51236 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64450 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52087 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60298 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54523 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61768 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65482 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63040 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51849 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61270 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52123 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60207 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64712 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55275 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53144 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55000 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62805 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64744 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58883 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60571 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62492 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59746 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51145 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52399 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56841 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65144 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55632 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57624 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51244 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64592 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56671 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62859 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51600 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51145 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58000 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52164 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53979 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57993 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52148 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57366 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59969 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51301 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58803 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63992 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49601 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51276 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62620 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53673 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61050 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53128 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63156 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53486 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51229 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55489 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49799 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60471 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64208 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49657 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52859 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49592 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63754 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57173 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61390 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55114 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49928 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50079 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53461 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57207 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62064 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62768 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60525 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50093 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51179 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58522 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56583 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49656 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60811 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62616 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52059 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58952 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61528 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52299 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51842 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51229 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49935 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63303 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64593 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63103 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60005 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59880 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54754 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64470 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61222 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61840 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62608 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52297 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57349 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60780 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51239 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52817 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56270 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59436 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65468 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64609 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51137 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64069 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51153 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57012 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65456 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58660 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51701 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61741 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65141 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57096 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61838 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59523 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54782 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53732 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62440 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57138 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53893 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56412 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55123 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62605 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:62605 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62607 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:62608 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:62607 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:62608 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62609 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:62609 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57438 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57105 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55955 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63390 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60707 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63603 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59672 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65504 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61064 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53898 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54155 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55991 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58630 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52749 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56908 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56056 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51142 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52691 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60209 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52930 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62034 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52889 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58660 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62354 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51153 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63456 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62454 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60305 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50098 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55020 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57001 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57530 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60310 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57526 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62326 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62412 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57046 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55892 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62315 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58258 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57109 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53185 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54436 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51789 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54038 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59862 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56169 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51889 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55200 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60180 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65477 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60749 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54636 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65470 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59805 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54279 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49686 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60212 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56999 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51843 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65491 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61776 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51494 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:51494 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51504 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:51504 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51515 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:51515 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51517 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:51519 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:51517 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:51519 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51520 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:51520 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51525 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:51525 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51526 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:51526 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51937 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58603 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60625 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64727 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49722 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52721 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49659 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63400 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51159 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63469 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53316 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56312 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51178 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52739 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64458 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63832 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63137 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61483 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58367 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51993 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51343 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62617 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57023 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60335 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49750 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62615 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64184 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51158 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57860 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56467 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59386 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54891 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56439 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62207 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60586 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65143 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64700 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61323 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51161 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53944 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64314 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51450 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59212 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63379 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63499 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60958 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52088 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58049 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59276 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58033 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61247 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51160 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52277 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55325 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56839 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57143 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61118 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49636 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54338 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54896 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64605 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55533 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51159 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55275 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64579 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54402 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62926 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61609 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61105 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51484 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53580 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56031 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61164 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53332 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52239 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54450 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65472 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49673 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60186 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56848 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53977 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53768 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50078 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58854 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57439 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53013 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57364 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65474 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63191 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61008 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54256 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54062 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63370 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62421 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62224 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53148 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60974 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56047 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55508 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59811 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54273 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63808 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60621 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51915 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51137 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59219 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59872 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53397 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61139 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61066 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64462 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54407 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58665 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54317 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51688 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65458 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60898 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65478 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53125 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54951 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55868 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50074 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57496 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65529 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53078 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57067 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53579 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62819 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61868 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65474 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61749 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58118 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54134 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51267 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53652 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62638 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56617 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52585 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61661 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57579 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52572 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56419 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61111 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52416 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55208 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55210 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56404 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49642 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61782 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61281 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52678 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56107 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59467 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57069 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51498 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52498 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60157 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52153 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53276 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56028 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58314 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61745 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60473 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52955 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59249 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64243 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60192 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63648 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62594 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54180 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56558 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51924 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58425 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59550 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62745 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53580 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51869 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62979 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64433 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63580 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62107 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60334 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59932 - "GET / HTTP/1.1" 404 Not Found
