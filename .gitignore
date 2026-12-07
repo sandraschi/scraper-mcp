@@ -30,3 +30,7 @@ native/resources/*.exe
 native/binaries/*.exe
 native/gen/
 BUILD_LOG.md
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
