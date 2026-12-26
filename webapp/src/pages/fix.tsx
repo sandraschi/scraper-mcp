@@ -62,6 +62,7 @@ export default function FixPage() {
 					onKeyDown={(e) => e.key === "Enter" && runScan()}
 				/>
 				<button
+					type="button"
 					data-testid="fix-scan-btn"
 					onClick={() => runScan()}
 					disabled={loading || !repo}
@@ -81,6 +82,7 @@ export default function FixPage() {
 							{!result.applied &&
 								result.fixes?.range?.unconstrained_params > 0 && (
 									<button
+										type="button"
 										data-testid="apply-fix-btn"
 										onClick={runApply}
 										disabled={applying}
@@ -100,6 +102,7 @@ export default function FixPage() {
 							<ul className="space-y-1">
 								{result.issues.map((issue: string, i: number) => (
 									<li
+										// biome-ignore lint/suspicious/noArrayIndexKey: display-only list, items have no id and are never reordered.
 										key={i}
 										className="text-xs text-slate-400 leading-relaxed"
 									>
@@ -132,7 +135,11 @@ export default function FixPage() {
 										</thead>
 										<tbody>
 											{items.slice(0, 30).map((item: any, i: number) => (
-												<tr key={i} className="border-b border-slate-800/50">
+												<tr
+													// biome-ignore lint/suspicious/noArrayIndexKey: display-only list, items have no id and are never reordered.
+													key={i}
+													className="border-b border-slate-800/50"
+												>
 													<td className="py-1 pr-2 text-slate-300 font-mono">
 														{item.function}
 													</td>

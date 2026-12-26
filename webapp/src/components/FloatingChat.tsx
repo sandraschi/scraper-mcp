@@ -92,6 +92,7 @@ export default function FloatingChat() {
 	const endRef = useRef<HTMLDivElement>(null);
 	const inputRef = useRef<HTMLInputElement>(null);
 
+	// biome-ignore lint/correctness/useExhaustiveDependencies: messages is the intentional trigger (scroll on new message).
 	useEffect(() => {
 		endRef.current?.scrollIntoView({ behavior: "smooth" });
 	}, [messages]);
@@ -184,6 +185,7 @@ export default function FloatingChat() {
 	if (!open) {
 		return (
 			<button
+				type="button"
 				onClick={() => setOpen(true)}
 				className="fixed bottom-6 right-6 z-50 p-3.5 rounded-full bg-amber-500 text-zinc-950 shadow-xl hover:bg-amber-400 transition-all hover:scale-105"
 				title="Open chat"
@@ -229,6 +231,7 @@ export default function FloatingChat() {
 						))}
 					</select>
 					<button
+						type="button"
 						onClick={handleClear}
 						data-testid="chat-clear"
 						className="p-1 text-zinc-500 hover:text-red-400 transition-colors"
@@ -237,6 +240,7 @@ export default function FloatingChat() {
 						<Trash2 className="h-3.5 w-3.5" />
 					</button>
 					<button
+						type="button"
 						onClick={() => setOpen(false)}
 						className="p-1 text-zinc-500 hover:text-zinc-300 transition-colors"
 						title="Close"
@@ -252,6 +256,7 @@ export default function FloatingChat() {
 			>
 				{messages.map((msg, i) => (
 					<div
+						// biome-ignore lint/suspicious/noArrayIndexKey: display-only list, items have no id and are never reordered.
 						key={i}
 						className={`flex gap-2 ${msg.role === "user" ? "justify-end" : "justify-start"}`}
 					>

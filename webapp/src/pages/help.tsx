@@ -296,7 +296,11 @@ export default function HelpPage() {
 										"- to run MCP tools directly or use the Playwright archiver",
 									],
 								].map(([action, target, desc], i) => (
-									<li key={i} className="flex items-start gap-2">
+									<li
+										// biome-ignore lint/suspicious/noArrayIndexKey: display-only list, items have no id and are never reordered.
+										key={i}
+										className="flex items-start gap-2"
+									>
 										<span className="text-fleet-400 font-medium shrink-0">
 											{i + 1}.
 										</span>

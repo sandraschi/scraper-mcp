@@ -45,6 +45,7 @@ export function Sidebar() {
 					</span>
 				)}
 				<button
+					type="button"
 					onClick={toggle}
 					className="text-slate-500 hover:text-slate-300 text-xs"
 				>

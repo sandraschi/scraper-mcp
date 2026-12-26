@@ -197,8 +197,14 @@ export default function SettingsPage() {
 
 				{/* Provider dropdown */}
 				<div className="mb-3">
-					<label className="text-xs text-slate-400 block mb-1">Provider</label>
+					<label
+						htmlFor="llm-provider"
+						className="text-xs text-slate-400 block mb-1"
+					>
+						Provider
+					</label>
 					<select
+						id="llm-provider"
 						data-testid="llm-provider-select"
 						className="w-full bg-slate-800 border border-slate-700 rounded px-2 py-1.5 text-xs text-slate-200"
 						value={selectedProvider}
@@ -225,8 +231,14 @@ export default function SettingsPage() {
 				{/* Model dropdown */}
 				{selectedProvider && (
 					<div>
-						<label className="text-xs text-slate-400 block mb-1">Model</label>
+						<label
+							htmlFor="llm-model"
+							className="text-xs text-slate-400 block mb-1"
+						>
+							Model
+						</label>
 						<select
+							id="llm-model"
 							data-testid="llm-model-select"
 							className="w-full bg-slate-800 border border-slate-700 rounded px-2 py-1.5 text-xs text-slate-200"
 							value={selectedModel}

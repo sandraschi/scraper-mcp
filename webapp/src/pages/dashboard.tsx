@@ -207,6 +207,7 @@ export default function Dashboard() {
 					</p>
 				</div>
 				<button
+					type="button"
 					data-testid="refresh-all"
 					onClick={handleRefresh}
 					disabled={refreshing}

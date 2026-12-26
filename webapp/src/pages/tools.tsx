@@ -91,6 +91,7 @@ export default function ToolsPage() {
 		refreshStatus();
 	}, [append, refreshStatus]);
 
+	// biome-ignore lint/correctness/useExhaustiveDependencies: outSubdir is the intentional trigger (reload the tree when the folder changes).
 	useEffect(() => {
 		refreshTree();
 	}, [refreshTree, outSubdir]);

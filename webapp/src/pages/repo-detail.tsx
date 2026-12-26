@@ -140,6 +140,7 @@ function HistorySparkline({ entries }: { entries: HistoryEntry[] }) {
 					const c = GRADE_COLORS[g] || "bg-slate-700";
 					return (
 						<span
+							// biome-ignore lint/suspicious/noArrayIndexKey: display-only list, items have no id and are never reordered.
 							key={i}
 							title={`${new Date((h.recorded_at || 0) * 1000).toLocaleDateString()}: ${g}`}
 							className={`block w-3 h-4 rounded-sm ${c} opacity-${Math.max(20, 100 - i * 8)}`}
@@ -232,6 +233,7 @@ export default function RepoDetail() {
 					<ExternalLink size={14} />
 				</a>
 				<button
+					type="button"
 					onClick={handleRefresh}
 					disabled={refreshing}
 					className="ml-auto flex items-center gap-2 px-3 py-1.5 bg-fleet-600 hover:bg-fleet-500 disabled:opacity-50 rounded text-xs font-medium transition-colors"
@@ -444,6 +446,7 @@ export default function RepoDetail() {
 										<ul className="space-y-1">
 											{raw.top_issues.slice(0, 4).map((issue, i) => (
 												<li
+													// biome-ignore lint/suspicious/noArrayIndexKey: display-only list, items have no id and are never reordered.
 													key={i}
 													className="text-xs text-slate-400 flex items-start gap-1.5"
 												>
@@ -469,6 +472,7 @@ export default function RepoDetail() {
 										<div className="flex gap-1 flex-wrap">
 											{hist.slice(0, 8).map((h, i) => (
 												<span
+													// biome-ignore lint/suspicious/noArrayIndexKey: display-only list, items have no id and are never reordered.
 													key={i}
 													className={`text-[10px] px-1 py-0.5 rounded ${GRADE_COLORS[h.grade || "?"] || "bg-slate-700"} text-white`}
 													title={new Date(
