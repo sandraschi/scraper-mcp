@@ -1,0 +1,9 @@
+repos:
+  - repo: local
+    hooks:
+      - id: biome-check
+        name: Biome check (frontend)
+        entry: npm --prefix webapp run biome:ci
+        language: system
+        files: ^webapp/
+        pass_filenames: false

@@ -23,3 +23,16 @@ jobs:
         run: uv run ruff format src/ --check
       - name: Test
         run: uv run pytest tests/ -q
+
+  webapp:
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: webapp
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm ci
+      - run: npm run biome:ci
